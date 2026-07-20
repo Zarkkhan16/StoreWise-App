@@ -1,0 +1,67 @@
+name: storewise
+description: "StoreWise"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: 0.20.2
+
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.2
+  path_provider: ^2.1.5
+  uuid: ^4.5.1
+  path: ^1.9.1
+  image_picker: ^1.1.2
+  logging: ^1.2.0
+  dropdown_button2: ^2.3.9
+  google_mlkit_text_recognition: ^0.15.0
+  flutter_tesseract_ocr: ^0.4.30
+  image: ^4.5.4
+  image_cropper: ^9.1.0
+  google_mlkit_barcode_scanning: ^0.14.1
+  camera: ^0.11.1
+  permission_handler: ^11.4.0
+  http: ^1.2.0
+  url_launcher: ^6.2.4
+  go_router: ^13.2.0
+  flutter_local_notifications: ^17.1.2
+  timezone: ^0.9.3
+  gal: ^2.3.0
+  shared_preferences: ^2.2.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+  build_runner: ^2.4.15
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"
+  adaptive_icon_background: "#6AA069"  # Hintergrundfarbe für Android Adaptive Icon
+  adaptive_icon_foreground: "assets/app_icon.png"
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - lib/l10n/
+    - assets/images/
+    - assets/items/
+    - assets/app_icon.png

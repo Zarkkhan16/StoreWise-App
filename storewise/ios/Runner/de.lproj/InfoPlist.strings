@@ -1,0 +1,6 @@
+/* German localizations for permission prompts */
+"NSCameraUsageDescription" = "StoreWise benötigt Zugriff auf die Kamera, um Fotos zu machen und das Mindesthaltbarkeitsdatum zu scannen.";
+"NSPhotoLibraryUsageDescription" = "StoreWise benötigt Zugriff auf deine Mediathek, um Bilder für Artikel und Orte auszuwählen und zu speichern.";
+"NSPhotoLibraryAddUsageDescription" = "StoreWise benötigt die Berechtigung, Fotos in deiner Mediathek zu speichern.";
+
+

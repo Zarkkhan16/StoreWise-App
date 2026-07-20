@@ -1,0 +1,6 @@
+/* Spanish localizations for permission prompts */
+"NSCameraUsageDescription" = "StoreWise necesita acceso a la cámara para tomar fotos y escanear fechas de caducidad.";
+"NSPhotoLibraryUsageDescription" = "StoreWise necesita acceso a tu biblioteca de fotos para guardar y seleccionar imágenes para artículos y ubicaciones.";
+"NSPhotoLibraryAddUsageDescription" = "StoreWise necesita permiso para guardar fotos en tu biblioteca.";
+
+
